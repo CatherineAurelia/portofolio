@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - UI/UX Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>PORTOFOLIO</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#portofolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="btn-hire">Hire Me</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container hero-container">
+        <div class="hero-content">
+            <h3 class="greeting">Hi There! 👋</h3>
+            <h1 class="hero-title">
+                I'm <span class="box-biru-muda" >Catherine Aurelia Setiawan</span>
+            </h1>
+            <div class="title-line"></div>
+            <p class="hero-subtitle">UI/UX Designer | Web Designer</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Open for Discussion</a>
+                <a href="#portfolio" class="btn-secondary">View Portfolio</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <img src="C:\Users\Catherine Aurelia S\Downloads\profile_500x500.jpg" alt="Profile Picture">
+                <div class="decoration sun"></div>
+                <div class="decoration zigzag"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/profile.jpg" alt="About Me">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">A closer connection with me will lead to a deeper understanding.</p>
+                    <p class="about-description">
+                        <p class="about-description">
+                        Hi there! I'm Catherine Aurelia Setiawan, a 5th-semester Information Systems student who loves turning ideas into beautiful digital experiences ✨. Right now, I'm exploring the exciting world of UI/UX Design while mastering HTML, CSS, and JavaScript. I'm that person who gets genuinely excited about perfectly aligned pixels and smooth user interactions! Whether it's designing intuitive interfaces or coding them to life, I'm always ready to learn something new and create something amazing. Let's build something great together!
+</p>
+                    </p>
+                    <div class="about-buttons">
+                        <a href="#" class="btn-primary">Download CV</a>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/catherine-aurelia-setiawan-5032b6375?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="social-icon linkedin">in</a>
+                            <a href="https://instagram.com/aureliacthrn" class="social-icon instagram">ig</a>
+                            <a href="https://wa.me/<08998084267>" class="social-icon dribbble">wa</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">What Do I Do?</h2>
+            <div class="underline"></div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Create a design that is aesthetically pleasing but does not compromise the user experience.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"/>
+                            <polyline points="8 6 2 12 8 18"/>
+                        </svg>
+                    </div>
+                    <h3>Web Design</h3>
+                    <p>Make your website design into a live website that can be seen by others.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Creating a detailed and organised visual document will make it convenient to work on a project.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">My Creative Portfolio</h2>
+            <p class="portfolio-description">
+                A presentation about how I go through the <span class="highlight-text">process of creating creative designs.</span>
+            </p>
+            
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ui-design">UI Design</button>
+                <button class="filter-btn" data-filter="graphic-design">Graphic Design</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="ui-design">
+                    <div class="portfolio-image">
+                        <img src="images/project1.jpg" alt="Project 1">
+                        <div class="portfolio-overlay">
+                            <h3>E-Commerce Website</h3>
+                            <p>UI/UX Design</p>
+                            <a href="#" class="view-project">View Project →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ui-design">
+                    <div class="portfolio-image">
+                        <img src="images/project2.jpg" alt="Project 2">
+                        <div class="portfolio-overlay">
+                            <h3>Mobile App Design</h3>
+                            <p>UI/UX Design</p>
+                            <a href="#" class="view-project">View Project →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="graphic-design">
+                    <div class="portfolio-image">
+                        <img src="images/project3.jpg" alt="Project 3">
+                        <div class="portfolio-overlay">
+                            <h3>Brand Identity</h3>
+                            <p>Graphic Design</p>
+                            <a href="#" class="view-project">View Project →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="tools">
+        <div class="container">
+            <h2 class="section-title">Supporting Software For My Work</h2>
+            <div class="tools-grid">
+                <div class="tool-item">
+                    <div class="tool-icon figma"></div>
+                    <p>Figma</p>
+                    <span class="skill-level">Upper Intermediate</span>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon ai"></div>
+                    <p>Illustrator</p>
+                    <span class="skill-level">Upper Intermediate</span>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon ps"></div>
+                    <p>Photoshop</p>
+                    <span class="skill-level">Upper Intermediate</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h3>You are thinking about collaborating to create a project?</h3>
+                <h2 class="contact-title">Let's Get To Work!</h2>
+                <a href="#" class="btn-primary">Open for Discussion</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                            <a href="https://www.linkedin.com/in/catherine-aurelia-setiawan-5032b6375?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="social-icon linkedin">LinkedIn</a>
+                            <a href="https://instagram.com/aureliacthrn" class="social-icon instagram">Instagram</a>
+                            <a href="https://wa.me/<08998084267>" class="social-icon dribbble">WhatsApp</a>
+            </div>
+            <p>&copy; 2025 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
